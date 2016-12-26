@@ -8,9 +8,13 @@ Download [widescreen fix](http://thirteenag.github.io/wfp#gta3), it contains asi
 Download [modloader](https://github.com/thelink2012/modloader/releases/latest).
 Install it as usual. Then I usually move all modloader files(modloader.asi, Readme.txt, Leia-me.txt) from root to modloader folder. Also widescreen fix can be moved inside modloader folder as well.
 Download more mods and install it to modloader folder. In this case, I'm going to use the following:
+
 [SaveLoader](https://github.com/ThirteenAG/III.VC.SA.SaveLoader/releases/latest)
+
 [WindowedMode](https://github.com/ThirteenAG/III.VC.SA.WindowedMode/releases/latest)
+
 [SilentPatch](http://gtaforums.com/topic/669045-silentpatch/)
+
 [SkyGfx](http://gtaforums.com/topic/750681-skygfx-ps2-and-xbox-graphics-for-pc/)
 
 When everything is installed, file structure inside modloader folder should be something like this:
