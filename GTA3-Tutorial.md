@@ -114,4 +114,4 @@ Final ini:
 
 And you're all set. In case you want to test the results, set **`AlwaysUpdate`** to **1** and launch the game. This dialog should appear:
 
-![](http://i.imgur.com/DuiRnSD.png)
+![](http://i.imgur.com/K28VGPd.png)
